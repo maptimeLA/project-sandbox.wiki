@@ -1,1 +1,0 @@
-# Exploration 1 | LA City Owned Properties Home
