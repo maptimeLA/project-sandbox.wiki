@@ -17,3 +17,9 @@ Here you will learn how to:
  * [Mapbox Studio](www.mapbox.com)
  * [Mapbox.JS](www.mapbox.com)
 * How to host your map on github with leaflet, geojson.io, mapbox.js
+
+## Open Data Portals
+
+First things first, lets get some data! 
+
+There are two open data portals available on LA
