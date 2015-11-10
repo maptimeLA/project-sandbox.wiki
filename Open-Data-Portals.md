@@ -23,6 +23,14 @@ In these assessments, the County Assessor provides information such as:
 * [And much more!](http://assessor.lacounty.gov/local-roll/)
 
 ### So we can use assessor's data to find properties owned by the City of LA?
-Yes, and we're fortunate that the assessor has contributed their data to the open data initiative that the County of LA started. So let's go find it! Fire up a new tab, and goto [data.lacounty.gov](https://data.lacity.org/){:target="_blank"}
+Yes, and we're fortunate that the assessor has contributed their data to the open data initiative that the County of LA started. So let's go find it! Fire up a new tab, and goto [data.lacounty.gov](https://data.lacounty.gov/)
 
 ![image](https://cloud.githubusercontent.com/assets/6407796/11057172/d0eeac92-873d-11e5-94d9-69cfba7c3dd6.png)
+
+With the county data portal you can get the data without having to create an account. If you filter your data on the portal, you are able to save the results to your account and use it later OR you can have the data directly load to your map without having you host it!
+
+### What do you mean without having me to host it?
+For example, there's a dataset in the portal called [**Locations/Points of Interest**](https://data.lacounty.gov/Community/Locations-Points-of-Interest-LMS-Data-/eu43-s7vm). This set contains over 73,000 locations ranging from Arts and Recreation / Community Groups / Post Offices / Social Services and Municipal Service locations. It's a treasure trove of amazing data for making maps!
+
+This is what it looks like on the website
+![image](https://cloud.githubusercontent.com/assets/6407796/11057418/b1dae102-873f-11e5-981f-3e041a5a1c2d.png)
