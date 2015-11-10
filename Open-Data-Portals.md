@@ -22,7 +22,7 @@ In these assessments, the County Assessor provides information such as:
 * Use of the property
 * [And much more!](http://assessor.lacounty.gov/local-roll/)
 
-### So we can use assessor's data to find properties owned by the City of LA?
+### _So we can use assessor's data to find properties owned by the City of LA?_
 Yes, and we're fortunate that the assessor has contributed their data to the open data initiative that the County of LA started. So let's go find it! Fire up a new tab, and goto [data.lacounty.gov](https://data.lacounty.gov/)
 
 ![image](https://cloud.githubusercontent.com/assets/6407796/11057172/d0eeac92-873d-11e5-94d9-69cfba7c3dd6.png)
