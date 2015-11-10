@@ -29,11 +29,16 @@ Yes, and we're fortunate that the assessor has contributed their data to the ope
 
 With the county data portal you can get the data without having to create an account. If you filter your data on the portal, you are able to save the results to your account and use it later OR you can have the data directly load to your map without having you host it!
 
+Filtering data means getting user-defined data within a large dataset. The filtering is done through a series of functions like only displaying LA City owned properties in a dataset that has all the properties in LA County.
+
 ### _What do you mean without having me to host it?_
 For example, there's a dataset in the portal called [**Locations/Points of Interest**](https://data.lacounty.gov/Community/Locations-Points-of-Interest-LMS-Data-/eu43-s7vm). This set contains over 73,000 locations ranging from Arts and Recreation / Community Groups / Post Offices / Social Services and Municipal Service locations. It's a treasure trove of amazing data for making maps!
 
 This is what it looks like on the website
 ![image](https://cloud.githubusercontent.com/assets/6407796/11057418/b1dae102-873f-11e5-981f-3e041a5a1c2d.png)
 
-Here you have two choices:
+Here you have 3 choices:
+
 1. You can download the entire dataset for use on QGIS
+2. You can filter it here on the data portal with your account and download what you are looking for in that dataset.
+3. The filtered dataset that you save on your open portal account can be accessed whenever you load up your webmap, be it leaflet or mapbox.js.
