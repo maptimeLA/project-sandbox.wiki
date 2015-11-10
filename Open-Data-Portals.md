@@ -2,7 +2,7 @@ We're gonna take a look at two open data portals and learn how to gather the dat
 
 ## "Where are all the properties owned by the City of LA?"
 
-### _So where do we go to find these properties?_
+### _So where do we go find these properties?_
 Now properties are recorded and tracked by the Los Angeles County Assessor, a department of the County of LA. The responsibilities of the Assessor include ([Source](http://assessor.co.la.ca.us/extranet/guides/taxguide.aspx))
 * Locate all taxable property in the County and identify the ownership.
 * Establish a taxable value for all property subject to property taxation.
@@ -29,8 +29,11 @@ Yes, and we're fortunate that the assessor has contributed their data to the ope
 
 With the county data portal you can get the data without having to create an account. If you filter your data on the portal, you are able to save the results to your account and use it later OR you can have the data directly load to your map without having you host it!
 
-### What do you mean without having me to host it?
+### _What do you mean without having me to host it?_
 For example, there's a dataset in the portal called [**Locations/Points of Interest**](https://data.lacounty.gov/Community/Locations-Points-of-Interest-LMS-Data-/eu43-s7vm). This set contains over 73,000 locations ranging from Arts and Recreation / Community Groups / Post Offices / Social Services and Municipal Service locations. It's a treasure trove of amazing data for making maps!
 
 This is what it looks like on the website
 ![image](https://cloud.githubusercontent.com/assets/6407796/11057418/b1dae102-873f-11e5-981f-3e041a5a1c2d.png)
+
+Here you have two choices:
+1. You can download the entire dataset for use on QGIS
