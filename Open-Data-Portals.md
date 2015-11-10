@@ -1,0 +1,28 @@
+We're gonna take a look at two open data portals and learn how to gather the data, if available, to address our question, 
+
+## "Where are all the properties owned by the City of LA?"
+
+### _So where do we go to find these properties?_
+Now properties are recorded and tracked by the Los Angeles County Assessor, a department of the County of LA. The responsibilities of the Assessor include ([Source](http://assessor.co.la.ca.us/extranet/guides/taxguide.aspx))
+* Locate all taxable property in the County and identify the ownership.
+* Establish a taxable value for all property subject to property taxation.
+* Complete an assessment roll showing the assessed values of all property.
+* Apply all legal exemptions.
+
+This map shows all the properties that the County Assessor must manage, this includes all 88 cities and unincorporated areas.
+![image](https://cloud.githubusercontent.com/assets/6407796/11056859/d6104594-873a-11e5-9136-d5c9481475c8.png)
+
+In these assessments, the County Assessor provides information such as:
+* The property address
+* The name of the owner and their address if not the same as the property 
+ * In the data portals, this information is not available due to privacy issues, but they can be [purchased directly from the assessor](http://assessor.lacounty.gov/data-for-sale-general-information/). 
+ * Publicly Owned parcels, on the other hand are available from the data portals.
+* The year the buildings were built
+* Land Value
+* Use of the property
+* [And much more!](http://assessor.lacounty.gov/local-roll/)
+
+### So we can use assessor's data to find properties owned by the City of LA?
+Yes, and we're fortunate that the assessor has contributed their data to the open data initiative that the County of LA started. So let's go find it! Fire up a new tab, and goto [data.lacounty.gov](https://data.lacity.org/)
+
+![image](https://cloud.githubusercontent.com/assets/6407796/11057172/d0eeac92-873d-11e5-94d9-69cfba7c3dd6.png)
