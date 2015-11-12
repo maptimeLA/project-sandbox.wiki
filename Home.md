@@ -6,8 +6,7 @@
 - [ ] **Get files**: Get GitHub files - https://github.com/maptimeLA/project-sandbox/archive/master.zip
 - [ ] **Check out the folders**: Look at the Maps and the data behind it. Look at the Data folder.
 - [ ] **Check out the first issue**: https://github.com/maptimeLA/project-sandbox/issues/13
-
-- Create accounts for the data portals, LA City, LA County
+- [ ] Create accounts for the data portals, LA City, LA County
 
 # Questions we will explore:
 
