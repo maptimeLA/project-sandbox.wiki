@@ -12,3 +12,11 @@
 - Check out the files: Look at the Maps and the data behind it. Look at the Data folder.
 
 - Create accounts for the data portals, LA City, LA County
+
+# Questions we will explore:
+
+1. Where are all the properties owned by the City of LA? Let's map them. https://github.com/maptimeLA/project-sandbox/wiki/Open-Data-Portals
+
+2. Does my street have empty government-owned lots? Let's find it on the map. https://github.com/maptimeLA/project-sandbox/wiki/Exploration-1-%7C-LA-City-Owned-Properties
+
+3. Are any of these city properties near Business Improvement Districts (BID)? Where are the BIDs? Let's explore the areas on our map. https://github.com/maptimeLA/project-sandbox/wiki/Open-Data-Portal---Downloading
