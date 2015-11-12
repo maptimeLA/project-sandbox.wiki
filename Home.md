@@ -2,8 +2,6 @@ Welcome to the project-sandbox wiki!
 
 # Getting started:
 
-What to bring:
-
 - Everyone: QGIS - download and install QGIS (an open source GIS software) it’s about 300 mb. Installation using Windows should be just downloading the Install file. Mac users need additional software to make QGIS work on their system (use this LINK for instructions).
 - Everyone: Code Editor -  Since we will be coding, you should download a text editor like Sublime, Brackets or Atom.
 
